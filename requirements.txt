@@ -1,0 +1,13 @@
+# AI Agent Requirements
+# Ingestion
+google-play-scraper>=1.2.4
+pandas>=2.0.0
+langdetect>=1.0.9
+emoji>=2.8.0
+# Analysis
+groq>=0.9.0
+python-dotenv>=1.0.0
+# Phase 3: MCP HTTP client
+requests>=2.31.0
+# MCP
+mcp>=0.1.0
